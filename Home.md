@@ -3,5 +3,5 @@ We started with how much of our work to be completed by the end of every week to
 A brief discussion about the various components which we are going to be working with respect to this project was discussed.
 Personal task was divided among the members to be done on weekly basis.Started with a survey on voice authentication.
 Created a Github account where the software part of the project will be updated on a regular basis.
-Initial phase of the blog is  created to show the progress of the project every week.
+Initial phase of the blog was created to show the progress of the project every week.
 
