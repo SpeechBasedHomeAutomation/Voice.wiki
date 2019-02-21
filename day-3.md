@@ -19,3 +19,14 @@ Microphone
 Software Specifications: 
 API for Speaker and Voice Recognition
 Programming Language: Python
+
+Some of available speech recognition APIs:
+Online APIs:
+1.Google speech API
+2.Microsoft Cognitive Services
+3.Vocapia Speech to text API
+
+Offline APIs:
+1.UWP Speech recognition
+2.CMU Sphinx
+3.Kaldi
