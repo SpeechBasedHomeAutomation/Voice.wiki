@@ -1,0 +1,2 @@
+Till now, we have created the web interface and also implemented the speech recognition and voice recording for our system. yesterday, we tried to connect and implement the same using our college system, where we faced some major issues while connecting our raspberry pi. But, still we resolved those issues and then tested our work done till now. 
+Currently, we are working on voice authentication and creating database for our web interface.
